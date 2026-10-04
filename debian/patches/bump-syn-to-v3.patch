@@ -1,0 +1,26 @@
+Description: chore(bindgen): bump `syn` to v3
+Author: AudaciousAxiom <179637270+AudaciousAxiom@users.noreply.github.com>
+Origin: upstream, https://github.com/rust-lang/rust-bindgen/commit/4ffa53d642c377047b98e239f84f6d40ba5141d4
+Forwarded: not-needed
+Last-Update: 2026-09-29
+---
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -119,7 +119,7 @@ version = "0.4"
+ optional = true
+ 
+ [dependencies.prettyplease]
+-version = "0.2.7"
++version = "0.3"
+ features = ["verbatim"]
+ optional = true
+ 
+@@ -145,7 +145,7 @@ version = "2"
+ version = "1"
+ 
+ [dependencies.syn]
+-version = "2.0"
++version = "3.0"
+ features = [
+     "full",
+     "extra-traits",

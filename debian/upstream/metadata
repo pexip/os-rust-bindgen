@@ -1,0 +1,4 @@
+Archive: crates.io
+Repository-Browse: https://github.com/rust-lang/rust-bindgen
+Repository: https://github.com/rust-lang/rust-bindgen.git
+Documentation: https://docs.rs/bindgen
