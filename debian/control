@@ -25,8 +25,9 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-syn-3+extra-traits-dev <!nocheck>,
  librust-syn-3+full-dev <!nocheck>,
  librust-syn-3+visit-mut-dev <!nocheck>
-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
-Uploaders:
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+XSBC-Pexip-Original-Uploaders:
  Ximin Luo <infinity0@debian.org>,
  kpcyrd <git@rxv.cc>,
  NoisyCoil <noisycoil@debian.org>
@@ -36,6 +37,7 @@ Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/bi
 Homepage: https://rust-lang.github.io/rust-bindgen/
 X-Cargo-Crate: bindgen
 X-Cargo-Crate-Version: 0.72.1
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: librust-bindgen-dev
 Architecture: any
